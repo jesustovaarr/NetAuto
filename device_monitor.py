@@ -87,7 +87,7 @@ def obtener_estado(conexion):
 
     return estado
 
-# comparad dos snapshots y retornad una lista de cambios detectados
+# compara dos snapshots y retorna una lista de cambios detectados
 def comparar_estados(anterior, actual):
     cambios = []
 

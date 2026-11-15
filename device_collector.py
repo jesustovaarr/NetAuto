@@ -78,8 +78,8 @@ def obtener_rutas(conexion):
         idx = partes.index(red)
         detalle = " ".join(partes[idx + 1:])
         rutas.append({
-            "tipo":    tipo_map[partes[0]],
-            "red":     red,
+            "tipo": tipo_map[partes[0]],
+            "red": red,
             "detalle": detalle
         })
     return rutas
