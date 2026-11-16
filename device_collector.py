@@ -27,7 +27,7 @@ def obtener_version(conexion):
     for linea in salida.splitlines():
         partes = linea.split()
 
-        if "Version" in partes:
+        if "Version" in partes and version_ios == "N/A":
             idx = partes.index("Version")
             version_ios = partes[idx + 1]
 

@@ -91,8 +91,10 @@ def verificar_cambios(conexion):
         partes = linea.split()
         if not partes or partes[0] not in tipo_map:
             continue
-        red = next((p for p in partes if "." in p and p[0].isdigit()), "N/A")
-        idx = partes.index(red) if red != "N/A" else 1
+        red = next((p for p in partes if "." in p and p[0].isdigit()), None)
+        if red is None:
+            continue
+        idx = partes.index(red)
         detalle = " ".join(partes[idx + 1:])
         rutas.append({
             "tipo": tipo_map[partes[0]],
